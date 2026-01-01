@@ -1,0 +1,557 @@
+{
+    "version": 2,
+    "bodyType": "male",
+    "selections": {
+        "body": {
+            "itemId": "body",
+            "variant": "light",
+            "name": "Body color (light)"
+        },
+        "expression": {
+            "itemId": "face_neutral",
+            "variant": "light",
+            "name": "Neutral (light)"
+        },
+        "legs": {
+            "itemId": "legs_cuffed",
+            "variant": "brown",
+            "name": "Cuffed Pants (brown)"
+        },
+        "head": {
+            "itemId": "heads_human_male",
+            "variant": "light",
+            "name": "Human male (light)"
+        },
+        "nose": {
+            "itemId": "head_nose_straight",
+            "variant": "light",
+            "name": "Straight nose (light)"
+        },
+        "clothes": {
+            "itemId": "torso_clothes_longsleeve2",
+            "variant": "blue",
+            "name": "Longsleeve 2 (blue)"
+        },
+        "sash": {
+            "itemId": "belt_obi",
+            "variant": "black",
+            "name": "Obi (black)"
+        },
+        "hair": {
+            "itemId": "hair_spiked2",
+            "variant": "white",
+            "name": "Spiked2 (white)"
+        },
+        "weapon": {
+            "itemId": "tool_thrust",
+            "variant": "shovel",
+            "name": "Thrust (shovel)"
+        },
+        "shoes": {
+            "itemId": "feet_boots_basic",
+            "variant": "black",
+            "name": "Basic Boots (black)"
+        }
+    },
+    "selectedAnimation": "walk",
+    "showTransparencyGrid": true,
+    "applyTransparencyMask": false,
+    "matchBodyColorEnabled": true,
+    "compactDisplay": true,
+    "enabledLicenses": {
+        "CC0": true,
+        "CC-BY-SA": true,
+        "CC-BY": true,
+        "OGA-BY": true,
+        "GPL": true
+    },
+    "enabledAnimations": {
+        "spellcast": false,
+        "thrust": true,
+        "walk": true,
+        "slash": false,
+        "shoot": false,
+        "hurt": false,
+        "climb": false,
+        "idle": false,
+        "jump": false,
+        "sit": true,
+        "emote": false,
+        "run": false,
+        "watering": false,
+        "combat": false,
+        "1h_slash": false,
+        "1h_backslash": false,
+        "1h_halfslash": false
+    },
+    "url": "https://liberatedpixelcup.github.io/Universal-LPC-Spritesheet-Character-Generator/#sex=male&body=Body_color_light&expression=Neutral_light&legs=Cuffed_Pants_brown&head=Human_male_light&nose=Straight_nose_light&clothes=Longsleeve_2_blue&sash=Obi_black&hair=Spiked2_white&weapon=Thrust_shovel&shoes=Basic_Boots_black",
+    "layers": [
+        {
+            "itemId": "tool_thrust",
+            "variant": "shovel",
+            "zPos": 9,
+            "layerNum": 1,
+            "yPos": 0,
+            "isCustom": false,
+            "fileName": "tools/thrust/background/spellcast/shovel.png",
+            "supportedAnimations": [
+                "spellcast",
+                "thrust",
+                "walk",
+                "slash",
+                "shoot",
+                "hurt"
+            ]
+        },
+        {
+            "itemId": "body",
+            "variant": "light",
+            "zPos": 10,
+            "layerNum": 1,
+            "yPos": 0,
+            "isCustom": false,
+            "fileName": "body/bodies/male/spellcast/light.png",
+            "supportedAnimations": [
+                "spellcast",
+                "thrust",
+                "walk",
+                "slash",
+                "shoot",
+                "hurt",
+                "climb",
+                "idle",
+                "jump",
+                "sit",
+                "emote",
+                "run",
+                "combat_idle",
+                "backslash",
+                "halfslash"
+            ]
+        },
+        {
+            "itemId": "legs_cuffed",
+            "variant": "brown",
+            "zPos": 20,
+            "layerNum": 1,
+            "yPos": 0,
+            "isCustom": false,
+            "fileName": "legs/cuffed/male/spellcast/brown.png",
+            "supportedAnimations": [
+                "spellcast",
+                "thrust",
+                "walk",
+                "slash",
+                "shoot",
+                "hurt",
+                "climb",
+                "idle",
+                "jump",
+                "sit",
+                "emote",
+                "run",
+                "combat_idle",
+                "backslash",
+                "halfslash"
+            ]
+        },
+        {
+            "itemId": "feet_boots_basic",
+            "variant": "black",
+            "zPos": 25,
+            "layerNum": 1,
+            "yPos": 0,
+            "isCustom": false,
+            "fileName": "feet/boots/basic/male/spellcast/black.png",
+            "supportedAnimations": [
+                "spellcast",
+                "thrust",
+                "walk",
+                "slash",
+                "shoot",
+                "hurt",
+                "climb",
+                "idle",
+                "jump",
+                "sit",
+                "emote",
+                "run",
+                "combat_idle",
+                "backslash",
+                "halfslash"
+            ]
+        },
+        {
+            "itemId": "torso_clothes_longsleeve2",
+            "variant": "blue",
+            "zPos": 35,
+            "layerNum": 1,
+            "yPos": 0,
+            "isCustom": false,
+            "fileName": "torso/clothes/longsleeve/longsleeve2/male/spellcast/blue.png",
+            "supportedAnimations": [
+                "spellcast",
+                "thrust",
+                "walk",
+                "slash",
+                "shoot",
+                "hurt",
+                "climb",
+                "idle",
+                "jump",
+                "sit",
+                "emote",
+                "run",
+                "combat_idle",
+                "backslash",
+                "halfslash"
+            ]
+        },
+        {
+            "itemId": "belt_obi",
+            "variant": "black",
+            "zPos": 65,
+            "layerNum": 1,
+            "yPos": 0,
+            "isCustom": false,
+            "fileName": "torso/waist/obi/male/spellcast/black.png",
+            "supportedAnimations": [
+                "spellcast",
+                "thrust",
+                "walk",
+                "slash",
+                "shoot",
+                "hurt",
+                "climb",
+                "idle",
+                "jump",
+                "sit",
+                "emote",
+                "run",
+                "combat_idle",
+                "backslash",
+                "halfslash"
+            ]
+        },
+        {
+            "itemId": "heads_human_male",
+            "variant": "light",
+            "zPos": 100,
+            "layerNum": 1,
+            "yPos": 0,
+            "isCustom": false,
+            "fileName": "head/heads/human/male/spellcast/light.png",
+            "supportedAnimations": [
+                "spellcast",
+                "thrust",
+                "walk",
+                "slash",
+                "shoot",
+                "hurt",
+                "climb",
+                "idle",
+                "jump",
+                "sit",
+                "emote",
+                "run",
+                "combat_idle",
+                "backslash",
+                "halfslash"
+            ]
+        },
+        {
+            "itemId": "face_neutral",
+            "variant": "light",
+            "zPos": 101,
+            "layerNum": 1,
+            "yPos": 0,
+            "isCustom": false,
+            "fileName": "head/faces/male/neutral/spellcast/light.png",
+            "supportedAnimations": [
+                "spellcast",
+                "thrust",
+                "walk",
+                "slash",
+                "shoot",
+                "hurt",
+                "climb",
+                "idle",
+                "jump",
+                "sit",
+                "emote",
+                "run",
+                "combat_idle",
+                "backslash",
+                "halfslash"
+            ]
+        },
+        {
+            "itemId": "head_nose_straight",
+            "variant": "light",
+            "zPos": 105,
+            "layerNum": 1,
+            "yPos": 0,
+            "isCustom": false,
+            "fileName": "head/nose/straight/adult/spellcast/light.png",
+            "supportedAnimations": [
+                "spellcast",
+                "thrust",
+                "walk",
+                "slash",
+                "shoot",
+                "hurt",
+                "climb",
+                "idle",
+                "jump",
+                "sit",
+                "emote",
+                "run",
+                "combat_idle",
+                "backslash",
+                "halfslash"
+            ]
+        },
+        {
+            "itemId": "hair_spiked2",
+            "variant": "white",
+            "zPos": 120,
+            "layerNum": 1,
+            "yPos": 0,
+            "isCustom": false,
+            "fileName": "hair/spiked2/adult/spellcast/white.png",
+            "supportedAnimations": [
+                "spellcast",
+                "thrust",
+                "walk",
+                "slash",
+                "shoot",
+                "hurt",
+                "climb",
+                "idle",
+                "jump",
+                "sit",
+                "emote",
+                "run",
+                "combat_idle",
+                "backslash",
+                "halfslash"
+            ]
+        },
+        {
+            "itemId": "tool_thrust",
+            "variant": "shovel",
+            "zPos": 150,
+            "layerNum": 2,
+            "yPos": 0,
+            "isCustom": false,
+            "fileName": "tools/thrust/foreground/spellcast/shovel.png",
+            "supportedAnimations": [
+                "spellcast",
+                "thrust",
+                "walk",
+                "slash",
+                "shoot",
+                "hurt"
+            ]
+        }
+    ],
+    "credits": [
+        {
+            "fileName": "body/bodies/male/walk/light.png",
+            "file": "body/bodies/male",
+            "notes": "see details at https://opengameart.org/content/lpc-character-bases; 'Thick' Male Revised Run/Climb by JaidynReiman (based on ElizaWy's LPC Revised)",
+            "authors": [
+                "bluecarrot16",
+                "JaidynReiman",
+                "Benjamin K. Smith (BenCreating)",
+                "Evert",
+                "Eliza Wyatt (ElizaWy)",
+                "TheraHedwig",
+                "MuffinElZangano",
+                "Durrani",
+                "Johannes Sjölund (wulax)",
+                "Stephen Challener (Redshrike)"
+            ],
+            "licenses": [
+                "OGA-BY 3.0",
+                "CC-BY-SA 3.0",
+                "GPL 3.0"
+            ],
+            "urls": [
+                "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+                "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+                "https://opengameart.org/content/lpc-male-jumping-animation-by-durrani",
+                "https://opengameart.org/content/lpc-runcycle-and-diagonal-walkcycle",
+                "https://opengameart.org/content/lpc-revised-character-basics",
+                "https://opengameart.org/content/lpc-be-seated",
+                "https://opengameart.org/content/lpc-runcycle-for-male-muscular-and-pregnant-character-bases-with-modular-heads",
+                "https://opengameart.org/content/lpc-jump-expanded",
+                "https://opengameart.org/content/lpc-character-bases"
+            ]
+        },
+        {
+            "fileName": "head/faces/male/neutral/walk/light.png",
+            "file": "head/faces",
+            "notes": "Original by Redshrike, Expressions by ElizaWy, mapped to all frames by JaidynReiman",
+            "authors": [
+                "JaidynReiman",
+                "ElizaWy",
+                "Stephen Challener (Redshrike)"
+            ],
+            "licenses": [
+                "OGA-BY 3.0"
+            ],
+            "urls": [
+                "https://github.com/ElizaWy/LPC/tree/main/Characters/Head",
+                "https://opengameart.org/content/ulpc-expanded-expressions"
+            ]
+        },
+        {
+            "fileName": "legs/cuffed/male/walk/brown.png",
+            "file": "legs/cuffed/male",
+            "notes": "Original bases by Redshrike, thrust/shoot bases by Wulax, original overalls by ElizaWy, base animations adapted from v3 overalls by bluecarrot16, pants by JaidynReiman",
+            "authors": [
+                "JaidynReiman",
+                "ElizaWy",
+                "Bluecarrot16",
+                "Johannes Sjölund (wulax)",
+                "Stephen Challener (Redshrike)"
+            ],
+            "licenses": [
+                "OGA-BY 3.0",
+                "GPL 3.0"
+            ],
+            "urls": [
+                "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing",
+                "https://opengameart.org/content/lpc-expanded-sit-run-jump-more",
+                "https://opengameart.org/content/lpc-expanded-pants"
+            ]
+        },
+        {
+            "fileName": "head/heads/human/male/walk/light.png",
+            "file": "head/heads/human/male",
+            "notes": "original head by Redshrike, tweaks by BenCreating, modular version by bluecarrot16",
+            "authors": [
+                "bluecarrot16",
+                "Benjamin K. Smith (BenCreating)",
+                "Stephen Challener (Redshrike)"
+            ],
+            "licenses": [
+                "OGA-BY 3.0",
+                "CC-BY-SA 3.0",
+                "GPL 3.0"
+            ],
+            "urls": [
+                "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+                "https://opengameart.org/content/lpc-character-bases"
+            ]
+        },
+        {
+            "fileName": "head/nose/straight/adult/walk/light.png",
+            "file": "head/nose/straight",
+            "notes": "",
+            "authors": [
+                "Thane Brimhall (pennomi)",
+                "laetissima",
+                "Matthew Krohn (makrohn)"
+            ],
+            "licenses": [
+                "GPL 3.0",
+                "CC-BY-SA 3.0"
+            ],
+            "urls": [
+                "https://opengameart.org/content/lpc-base-character-expressions"
+            ]
+        },
+        {
+            "fileName": "torso/clothes/longsleeve/longsleeve2/male/walk/blue.png",
+            "file": "torso/clothes/longsleeve/longsleeve2",
+            "notes": "original by ElizaWy; spellcast/thrust/shoot/hurt/male adapted from original by JaidynReiman",
+            "authors": [
+                "ElizaWy",
+                "JaidynReiman",
+                "Stephen Challener (Redshrike)",
+                "Johannes Sjölund (wulax)"
+            ],
+            "licenses": [
+                "OGA-BY 3.0"
+            ],
+            "urls": [
+                "https://opengameart.org/content/lpc-revised-character-basics",
+                "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing",
+                "https://opengameart.org/content/lpc-expanded-sit-run-jump-more",
+                "https://opengameart.org/content/lpc-expanded-simple-shirts"
+            ]
+        },
+        {
+            "fileName": "torso/waist/obi/male/walk/black.png",
+            "file": "torso/waist/obi",
+            "notes": "",
+            "authors": [
+                "JaidynReiman"
+            ],
+            "licenses": [
+                "OGA-BY 3.0+",
+                "CC-BY 3.0+",
+                "GPL 3.0"
+            ],
+            "urls": [
+                "https://opengameart.org/content/lpc-kimono-relm"
+            ]
+        },
+        {
+            "fileName": "hair/spiked2/adult/walk/white.png",
+            "file": "hair/spiked2",
+            "notes": "",
+            "authors": [
+                "Fabzy",
+                "bluecarrot16"
+            ],
+            "licenses": [
+                "CC-BY-SA 3.0"
+            ],
+            "urls": [
+                "https://opengameart.org/content/the-revolution-hair",
+                "https://opengameart.org/content/lpc-hair"
+            ]
+        },
+        {
+            "fileName": "tools/thrust/background/walk/shovel.png",
+            "file": "tools/thrust",
+            "notes": "",
+            "authors": [
+                "bluecarrot16",
+                "Pierre Vigier (pvigier)",
+                "Tuomo Untinen (reemax)",
+                "Johannes Sjölund (wulax)",
+                "and Inboxninja"
+            ],
+            "licenses": [
+                "CC-BY-SA 3.0"
+            ],
+            "urls": [
+                "https://opengameart.org/content/lpc-hand-tools"
+            ]
+        },
+        {
+            "fileName": "feet/boots/basic/male/walk/black.png",
+            "file": "feet/boots/basic",
+            "notes": "original by Nila122, edited for male and v3 bases by bluecarrot16, Jump/Sit/Emote/Run/Revised Combat by JaidynReiman",
+            "authors": [
+                "JaidynReiman",
+                "bluecarrot16",
+                "Nila122"
+            ],
+            "licenses": [
+                "OGA-BY 3.0",
+                "CC-BY-SA 3.0",
+                "GPL 2.0",
+                "GPL 3.0"
+            ],
+            "urls": [
+                "https://opengameart.org/content/lpc-clothes-and-hair",
+                "https://opengameart.org/content/lpc-expanded-socks-shoes"
+            ]
+        }
+    ]
+}
